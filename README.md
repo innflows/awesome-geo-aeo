@@ -144,6 +144,7 @@ This repository hosts machine-readable CSV datasets from empirical audits so res
 ### 6.1 Open-Source CLI Audits, Evals & MCP Servers
 
 - **[`innflows/website-ai-readiness-audit`](https://github.com/innflows/website-ai-readiness-audit)** *(MIT · Node.js & Python · Official MCP Registry `io.github.innflows/ai-readiness-audit`)* — Zero-dependency CLI (`npx @innflows/ai-readiness-audit <url>`) and stdio **Model Context Protocol (MCP) server** running a deterministic check across 14 AI crawlers in `robots.txt`, `/llms.txt` soft-404 detection, `/sitemap.xml`, SSR HTML visible character extractability, security headers, and `Schema.org` JSON-LD entity graphs.
+- **[Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer)** *(MIT · Claude Code plugin)*. Audits crawlability and internal links, drafts Schema.org JSON-LD, and writes or maintains llms.txt. The plugin is free and requires Claude Code.
 - **[`AnswerDotAI/llms-txt`](https://github.com/AnswerDotAI/llms-txt)** *(Apache-2.0)* — Reference specification, parser, and context-generation utilities for `/llms.txt`.
 - **[`danishashko/geo-aeo-tracker`](https://github.com/danishashko/geo-aeo-tracker)** *(Open Source)* — Self-hosted BYOK dashboard for running local prompt visibility checks across LLM APIs.
 - **[`amplifying-ai/ai-product-bench`](https://github.com/amplifying-ai/ai-product-bench)** *(Open Source)* — Evaluation harness for testing product recommendation recall across language models.

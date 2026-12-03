@@ -148,6 +148,7 @@ This repository hosts machine-readable CSV datasets from empirical audits so res
 - **[`danishashko/geo-aeo-tracker`](https://github.com/danishashko/geo-aeo-tracker)** *(Open Source)* — Self-hosted BYOK dashboard for running local prompt visibility checks across LLM APIs.
 - **[`amplifying-ai/ai-product-bench`](https://github.com/amplifying-ai/ai-product-bench)** *(Open Source)* — Evaluation harness for testing product recommendation recall across language models.
 - **[Google Rich Results Test](https://search.google.com/test/rich-results)** & **[Schema Markup Validator](https://validator.schema.org/)** — Free official validators for verifying JSON-LD syntax and Google rich-result eligibility.
+- **[AICitationTracker](https://aicitationtracker.pages.dev)** *(Free, no signup)* — Browser-based audit workflow and independent tool comparison for tracking brand citations and AI Share of Voice across ChatGPT, Perplexity, and Google AI Overviews; covers mention-vs-citation distinction, comparison-prompt benchmarking, and /llms.txt + FAQPage schema readiness.
 
 ### 6.2 Multi-Engine GEO & AEO Platforms (2026 Comparison Matrix)
 

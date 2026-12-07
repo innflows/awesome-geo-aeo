@@ -99,7 +99,7 @@ This repository hosts machine-readable CSV datasets from empirical audits so res
 
 ## 4. Peer-Reviewed Research Papers (2023–2026)
 
-> 📚 **Full 39-Paper Annotated Bibliography, CSV/BibTeX Catalog & 2023–2026 Literature Survey**: **[`innflows/geo-aeo-papers`](https://github.com/innflows/geo-aeo-papers)** ([English Survey](https://github.com/innflows/geo-aeo-papers/blob/main/SURVEY.md) · [中文体系化综述与逐篇深度解读](https://github.com/innflows/geo-aeo-papers/blob/main/SURVEY_CN.md))
+> 📚 **Full 43-Paper Annotated Bibliography, CSV/BibTeX Catalog & 2023–2026 Literature Survey**: **[`innflows/geo-aeo-papers`](https://github.com/innflows/geo-aeo-papers)** ([English Survey](https://github.com/innflows/geo-aeo-papers/blob/main/SURVEY.md) · [中文体系化综述与逐篇深度解读](https://github.com/innflows/geo-aeo-papers/blob/main/SURVEY_CN.md))
 
 ### Foundational GEO & Retrieval Mechanics
 

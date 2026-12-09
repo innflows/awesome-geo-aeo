@@ -99,7 +99,7 @@ This repository hosts machine-readable CSV datasets from empirical audits so res
 
 ## 4. Peer-Reviewed Research Papers (2023–2026)
 
-> 📚 **Full 43-Paper Annotated Bibliography, CSV/BibTeX Catalog & 2023–2026 Literature Survey**: **[`innflows/geo-aeo-papers`](https://github.com/innflows/geo-aeo-papers)** ([English Survey](https://github.com/innflows/geo-aeo-papers/blob/main/SURVEY.md) · [中文体系化综述与逐篇深度解读](https://github.com/innflows/geo-aeo-papers/blob/main/SURVEY_CN.md))
+> 📚 **Full 57-Paper Annotated Bibliography, CSV/BibTeX Catalog & 2023–2026 Literature Survey**: **[`innflows/geo-aeo-papers`](https://github.com/innflows/geo-aeo-papers)** ([English Survey](https://github.com/innflows/geo-aeo-papers/blob/main/SURVEY.md) · [中文体系化综述与逐篇深度解读](https://github.com/innflows/geo-aeo-papers/blob/main/SURVEY_CN.md))
 
 ### Foundational GEO & Retrieval Mechanics
 
@@ -110,6 +110,8 @@ This repository hosts machine-readable CSV datasets from empirical audits so res
 - **[E-GEO: A Testbed for Generative Engine Optimization in E-Commerce](https://arxiv.org/abs/2511.20867)** *(arXiv 2025)* — Evaluates 15 content rewriting heuristics across `7,000+` product-discovery queries in e-commerce RAG pipelines.
 - **[Beyond the Vacuum: Combinatorial Strategy Selection for Competitor-Aware GEO](https://arxiv.org/abs/2608.27631)** *(arXiv 2026)* — Models multi-vendor GEO as a non-zero-sum competitive game where optimal document strategies shift as category peers adopt structured optimization.
 - **[Search-o1: Agentic Search-Enhanced Large Reasoning Models](https://arxiv.org/abs/2501.05366)** *(arXiv 2025)* — Details how reasoning LLMs iteratively trigger multi-step web searches during inference to resolve knowledge gaps.
+- **[Generative AI Search Boosts Perceived Result Quality Regardless of Information Availability](https://arxiv.org/abs/2612.08402)** *(arXiv 2026 · Cornell Tech)* — Audits Google AI Overviews across 3,000+ U.S. counties plus an `N = 1,971` RCT, showing AIOs raise perceived credibility while cutting click propensity on cited sources even in information-sparse environments.
+- **[Auditing Generative Engine Optimization in Crypto-Asset Markets](https://doi.org/10.3390/data11120330)** *(Data / MDPI 2026 · 683 Hosts)* — Open RFC 9309 `robots.txt` and `/llms.txt` audit across 683 crypto hosts and 5 generative engines, finding rare AI crawler blocking and no significant association between `/llms.txt` licence claims and engine answers.
 
 ### Knowledge Conflicts, Trust & Adversarial Robustness
 

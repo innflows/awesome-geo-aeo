@@ -109,6 +109,7 @@
 ### 6.1 开源命令行审计工具与 MCP Server
 
 - **[`innflows/website-ai-readiness-audit`](https://github.com/innflows/website-ai-readiness-audit)** *(MIT 开源 · 零依赖 Node.js & Python · 官方 MCP Registry `io.github.innflows/ai-readiness-audit`)* — 支持一行命令 `npx @innflows/ai-readiness-audit <url>` 或接入 Claude Desktop / Cursor / VS Code MCP，自动检测 14 款 AI 爬虫 `robots.txt` 权限、`/llms.txt` 软 404 陷阱、SSR 首屏正文可提取度与 `Schema.org` JSON-LD 实体完整性。
+- **[Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer)** *(MIT 开源 · Claude Code 插件)*. 检查网站的可抓取性和站内链接，起草 Schema.org JSON-LD，并编写或维护 llms.txt。插件本身免费，需要 Claude Code。
 - **[`AnswerDotAI/llms-txt`](https://github.com/AnswerDotAI/llms-txt)** *(Apache-2.0)* — `/llms.txt` 官方参考解析器与上下文生成脚本。
 - **[`danishashko/geo-aeo-tracker`](https://github.com/danishashko/geo-aeo-tracker)** — 支持自带 API Key 本地自托管的基础可见度看板。
 

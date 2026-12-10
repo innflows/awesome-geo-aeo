@@ -167,6 +167,7 @@ This repository hosts machine-readable CSV datasets from empirical audits so res
 | **[Scrunch AI](https://scrunch.com)** | ChatGPT, Perplexity, Gemini, Google AIO, AI Mode, Copilot, Grok, Meta AI *(Claude on Ent.)* | Yes — topic-level source & citation tracking | **Yes** — page AI-readability diagnostics & content gap checks | **Self-serve $250/mo** (Core) · Enterprise Custom |
 | **[AthenaHQ](https://www.athenahq.ai)** | Major LLM & answer engine surfaces | Yes — source attribution & competitor share-of-voice | GEO recommendations & content workflows | Self-serve / Growth & Enterprise tiers |
 | **[Conductor](https://www.conductor.com)** | Enterprise AEO / AI search + traditional organic SEO | Yes — enterprise citation & referral intelligence | **Yes** — enterprise technical SEO + content intelligence | Enterprise Custom |
+| **[Lanesra AI](https://lanesra.ai)** | ChatGPT, Gemini, Google AI, Perplexity (core models; more models available as add-ons) | Source and citation tracking | Optimization recommendations (suggested next steps per topic) | Public pricing: from €60/mo excl. VAT (60 prompts, 3 models); 3-day free trial |
 
 *(For deeper procurement breakdowns, see [7 GEO Platforms Compared](https://www.innflows.com/blog/seo/how-to-choose-geo-tools-for-ai-search-visibility-monitoring) and [Profound Pricing & 5 Self-Serve Alternatives](https://www.innflows.com/blog/seo/profound-pricing-and-alternatives-2026).)*
 

@@ -170,6 +170,7 @@ This repository hosts machine-readable CSV datasets from empirical audits so res
 - **[`danishashko/geo-aeo-tracker`](https://github.com/danishashko/geo-aeo-tracker)** *(Open Source)* — Self-hosted BYOK dashboard for running local prompt visibility checks across LLM APIs.
 - **[`amplifying-ai/ai-product-bench`](https://github.com/amplifying-ai/ai-product-bench)** *(Open Source)* — Evaluation harness for testing product recommendation recall across language models.
 - **[Google Rich Results Test](https://search.google.com/test/rich-results)** & **[Schema Markup Validator](https://validator.schema.org/)** — Free official validators for verifying JSON-LD syntax and Google rich-result eligibility.
+- **[`CancelYourSaas/seo-mcp`](https://github.com/CancelYourSaas/seo-mcp)** *(MIT · Node.js stdio MCP server · npm `@cancelyoursaas/seo-mcp`)* — Free local MCP server for SEO and AI visibility: Google Search Console and GA4 reports, Bing Webmaster Tools and IndexNow, a robots-aware site crawler (broken links, redirects, titles/meta, canonicals, noindex, orphans, schema), AI-readiness scoring (AI crawler access, JS-only content, structured data, `llms.txt`, freshness), and live AI-visibility checks across ChatGPT, Claude and Perplexity. `seo_audit` combines them into a ranked action plan; runs locally with your own API keys.
 
 ### 6.2 Multi-Engine GEO & AEO Platforms (2026 Comparison Matrix)
 

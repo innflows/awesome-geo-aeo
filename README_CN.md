@@ -112,6 +112,7 @@
 - **[Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer)** *(MIT 开源 · Claude Code 插件)*. 检查网站的可抓取性和站内链接，起草 Schema.org JSON-LD，并编写或维护 llms.txt。插件本身免费，需要 Claude Code。
 - **[`AnswerDotAI/llms-txt`](https://github.com/AnswerDotAI/llms-txt)** *(Apache-2.0)* — `/llms.txt` 官方参考解析器与上下文生成脚本。
 - **[`danishashko/geo-aeo-tracker`](https://github.com/danishashko/geo-aeo-tracker)** — 支持自带 API Key 本地自托管的基础可见度看板。
+- **[`CancelYourSaas/seo-mcp`](https://github.com/CancelYourSaas/seo-mcp)** *(MIT 开源 · Node.js stdio MCP Server · npm `@cancelyoursaas/seo-mcp`)* — 本地运行的免费 SEO 与 AI 可见度 MCP Server：Google Search Console 与 GA4 报告、Bing Webmaster Tools 与 IndexNow、遵循 robots 的站点爬虫（死链、重定向、标题与 meta、canonical、noindex、孤立页、结构化数据）、AI 就绪度评分（AI 爬虫访问、纯 JS 内容、结构化数据、`llms.txt`、新鲜度），以及 ChatGPT / Claude / Perplexity 的 AI 可见度检查；`seo_audit` 将以上结果汇总为按优先级排序的行动清单，使用你自己的 API Key 在本地运行。
 
 ### 6.2 多引擎商业化 GEO / AEO 平台客观对比（2026 年 11 月公开核验）
 

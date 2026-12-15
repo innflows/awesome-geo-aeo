@@ -124,6 +124,7 @@
 | **[Peec AI](https://peec.ai)** | ChatGPT、Perplexity、Gemini、Google AIO、AI Mode、Bing AI Mode | 支持 — 区分显式引用（Cited）与检索参考（Used）URL | 提供 Agent 分析建议及 Looker Studio / MCP 接口 | **自助版 $95 / $245 / $495/月** · 企业版 |
 | **[OtterlyAI](https://otterly.ai)** | ChatGPT、Google AIO、AI Mode、Perplexity、Gemini、Copilot、Claude | 支持 — 域名级引用聚合与链接排名变化追踪 | 提供 AI 搜索优化建议与 Agent 分析 | **自助版 €29 / €189 / €489/月** · 企业版 |
 | **[Scrunch AI](https://scrunch.com)** | ChatGPT、Perplexity、Gemini、Google AIO、AI Mode、Copilot、Grok、Meta AI | 支持 — 按主题追踪信息源与引用占比 | **支持** — 页面 AI 可读性诊断与内容缺口检查 | **自助版 $250/月**（Core）· 企业定制 |
+| **[MaxGrowth Answers](https://maxgrowth.ai/geo/)**（[北京口袋智创 / 报价](https://maxgrowth.ai/services/pricing.html)） | ChatGPT、Gemini、Perplexity、豆包、千问、DeepSeek *(中外 6 引擎跨区对照)* | 支持 — 分列展示第三方引用 URL 与正文显式推荐上榜情况 | 免登录 [AI 爬虫检测](https://maxgrowth.ai/research/ai-crawler-checker.html) + [llms.txt 生成器](https://maxgrowth.ai/research/llms-txt-generator.html) + 托管 GEO | **首月免费试用** · **自助监测 $99/月** · 托管服务 $450/月起 |
 
 ---
 

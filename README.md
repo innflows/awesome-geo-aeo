@@ -157,6 +157,7 @@ This repository hosts machine-readable CSV datasets from empirical audits so res
 - **[State of B2B SaaS AI Search Readiness (`100` Public Websites Audited)](https://www.innflows.com/blog/seo/state-of-b2b-saas-ai-search-readiness-100-website-study)** *(Innflows Research, Nov 2026)* — Stratified HTTP, `robots.txt`, `/llms.txt`, WAF, and JSON-LD audit across five SaaS verticals.
 - **[2026 AEO / GEO Benchmarks Report](https://www.conductor.com/academy/aeo-geo-benchmarks-report/)** *(Conductor, 2026)* — Large-scale referral traffic and AI citation share analysis across `13,770` enterprise domains.
 - **[How Vercel Adapts SEO for LLMs and AI Search](https://vercel.com/blog/how-were-adapting-seo-for-llms-and-ai-search)** *(Vercel Engineering)* — First-party engineering walkthrough on SSR payload clarity, docs structure, and bot telemetry.
+- **[Which Accounting Software Do ChatGPT, Gemini and Claude Recommend? (`150` Answers to `50` Buyer Questions)](https://staila.app/reports/accounting-software)** *(Staila, Dec 2026)* — Brand-mention share across three assistants via official APIs: five vendors take `70%` of all mentions and QuickBooks is named first in `88` of `141` answers; per-answer CSV released under CC BY 4.0 on [Hugging Face](https://huggingface.co/datasets/staila/ai-recommendations-accounting-software).
 
 ---
 

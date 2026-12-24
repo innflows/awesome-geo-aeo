@@ -178,6 +178,8 @@
 | **[Conductor](https://www.conductor.com)** | 企业级 AEO / AI 搜索 + 传统自然搜索 SEO | 支持 — 企业级引用与 AI 引流洞察 | **支持** — 企业级技术 SEO + 内容智能平台 | 企业定制年框 |
 | **[Lanesra AI](https://lanesra.ai)** | ChatGPT、Gemini、Google AI、Perplexity（可扩展附加模型） | 支持 — 信源与引用追踪 | 按主题提供下一步优化建议 | 自助版 **€60/月起**（不含增值税，60 词/3 模型，含 3 天试用） |
 
+*(延伸选型对比详见：[2026 年 14 款主流 GEO 与 AI 搜索可见度工具横评](https://www.innflows.com/blog/seo/best-geo-optimization-tools-ai-seo-2026)、[8 款技术 SEO 与官网 AI 就绪度审计工具对比](https://www.innflows.com/blog/seo/best-technical-geo-ai-readiness-audit-tools-2026) 与 [Profound 定价拆解及 5 款自助替代方案](https://www.innflows.com/blog/seo/profound-pricing-and-alternatives-2026)。)*
+
 ---
 
 ## 7. 可直接复用的生产级配置模板 (`templates/`)
@@ -212,5 +214,17 @@ npx @innflows/ai-readiness-audit https://yourdomain.com
 ## 9. 贡献指南与引用说明
 
 欢迎通过 Pull Request 补充最新同行评审论文、可复现基准数据、开源工具或勘误更新（请先阅读 [`CONTRIBUTING.md`](./CONTRIBUTING.md)）。如需在文章或报告中引用本仓库基准数据，可通过右上角 **"Cite this repository"**（[`CITATION.cff`](./CITATION.cff)）引用 **Innflows Research (`https://www.innflows.com`)**。
+
+已被收录的开源工具、数据集或实证研究可按需选用以下徽章或网页引用代码（完全自愿，不作为 PR 审核条件）：
+
+![Listed on Awesome GEO & AEO](./assets/listed-badge.svg)
+
+```markdown
+[![Listed on Awesome GEO & AEO](https://raw.githubusercontent.com/innflows/awesome-geo-aeo/main/assets/listed-badge.svg)](https://github.com/innflows/awesome-geo-aeo)
+```
+
+```html
+Listed in <a href="https://github.com/innflows/awesome-geo-aeo">Awesome GEO &amp; AEO</a> (maintained by <a href="https://www.innflows.com">Innflows Research</a>)
+```
 
 本仓库内容遵循 **[CC0 1.0 Universal](./LICENSE)** 公共领域协议开放共享。

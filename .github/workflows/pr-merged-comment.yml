@@ -1,0 +1,66 @@
+name: Post-Merge Contributor Badge Note
+
+on:
+  pull_request_target:
+    types: [closed]
+
+permissions:
+  pull-requests: write
+
+jobs:
+  merged-note:
+    name: Share Listed Badge & Reference Snippet
+    if: >-
+      github.event.pull_request.merged == true &&
+      github.event.pull_request.user.type != 'Bot' &&
+      !contains(fromJSON('["daniel-innflows", "dgy5554"]'), github.event.pull_request.user.login)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Post badge and attribution snippet if not already shared
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const pr = context.payload.pull_request;
+            const owner = context.repo.owner;
+            const repo = context.repo.repo;
+            const issue_number = pr.number;
+            const author = pr.user.login;
+
+            const existing = await github.paginate(github.rest.issues.listComments, {
+              owner,
+              repo,
+              issue_number,
+              per_page: 100,
+            });
+
+            const alreadyPosted = existing.some(
+              (c) => typeof c.body === 'string' && c.body.includes('assets/listed-badge.svg')
+            );
+            if (alreadyPosted) {
+              core.info(`PR #${issue_number} already has a listed-badge comment; skipping.`);
+              return;
+            }
+
+            const body = [
+              `Thanks again @${author} — your contribution is now live on \`main\`!`,
+              '',
+              'If you would like to note the listing in your repository, dataset card, or research/documentation page (completely optional), feel free to use either snippet below:',
+              '',
+              '**Markdown badge** *(for GitHub, Hugging Face, or Zenodo READMEs)*:',
+              '![Listed on Awesome GEO & AEO](https://raw.githubusercontent.com/innflows/awesome-geo-aeo/main/assets/listed-badge.svg)',
+              '```markdown',
+              '[![Listed on Awesome GEO & AEO](https://raw.githubusercontent.com/innflows/awesome-geo-aeo/main/assets/listed-badge.svg)](https://github.com/innflows/awesome-geo-aeo)',
+              '```',
+              '',
+              '**HTML reference** *(for web reports, docs, or page footers)*:',
+              '```html',
+              'Listed in <a href="https://github.com/innflows/awesome-geo-aeo">Awesome GEO &amp; AEO</a> (maintained by <a href="https://www.innflows.com">Innflows Research</a>)',
+              '```',
+            ].join('\n');
+
+            await github.rest.issues.createComment({
+              owner,
+              repo,
+              issue_number,
+              body,
+            });

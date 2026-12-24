@@ -19,3 +19,19 @@ Thank you for helping keep **Awesome GEO & AEO** accurate, empirical, and vendor
   python3 scripts/validate_repo.py
   ```
 - [ ] Review our [Code of Conduct](./CODE_OF_CONDUCT.md).
+
+## After Your PR Is Merged (Optional Badge & Reference Link)
+
+If your tool, benchmark, or paper is listed here and you would like to link back from your repository, dataset card, or website (completely optional, never required for review), feel free to use either snippet below:
+
+![Listed on Awesome GEO & AEO](./assets/listed-badge.svg)
+
+**Markdown badge** *(for GitHub, Hugging Face, or Zenodo READMEs)*:
+```markdown
+[![Listed on Awesome GEO & AEO](https://raw.githubusercontent.com/innflows/awesome-geo-aeo/main/assets/listed-badge.svg)](https://github.com/innflows/awesome-geo-aeo)
+```
+
+**HTML reference** *(for research reports, documentation, or page footers)*:
+```html
+Listed in <a href="https://github.com/innflows/awesome-geo-aeo">Awesome GEO &amp; AEO</a> (maintained by <a href="https://www.innflows.com">Innflows Research</a>)
+```

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="214" height="20" viewBox="0 0 214 20" role="img" aria-label="Listed on: Awesome GEO &amp; AEO">
+  <title>Listed on: Awesome GEO &amp; AEO</title>
+  <clipPath id="r">
+    <rect width="214" height="20" rx="3" fill="#ffffff"/>
+  </clipPath>
+  <g clip-path="url(#r)">
+    <rect width="66" height="20" fill="#1e293b"/>
+    <rect x="66" width="148" height="20" fill="#0f766e"/>
+  </g>
+  <g fill="#ffffff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="11">
+    <text x="33" y="14">Listed on</text>
+    <text x="140" y="14" font-weight="600">Awesome GEO &amp; AEO</text>
+  </g>
+</svg>

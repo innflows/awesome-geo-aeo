@@ -200,7 +200,7 @@ This repository hosts machine-readable CSV datasets from empirical audits so res
 | **[Conductor](https://www.conductor.com)** | Enterprise AEO / AI search + traditional organic SEO | Yes — enterprise citation & referral intelligence | **Yes** — enterprise technical SEO + content intelligence | Enterprise Custom |
 | **[Lanesra AI](https://lanesra.ai)** | ChatGPT, Gemini, Google AI, Perplexity (core models; more models available as add-ons) | Source and citation tracking | Optimization recommendations (suggested next steps per topic) | Public pricing: from €60/mo excl. VAT (60 prompts, 3 models); 3-day free trial |
 
-*(For deeper procurement breakdowns, see [GEO Audit Tools for Technical SEO: 8 Platforms Compared](https://www.innflows.com/blog/seo/best-technical-geo-ai-readiness-audit-tools-2026), [7 GEO Platforms Compared](https://www.innflows.com/blog/seo/how-to-choose-geo-tools-for-ai-search-visibility-monitoring), and [Profound Pricing & 5 Self-Serve Alternatives](https://www.innflows.com/blog/seo/profound-pricing-and-alternatives-2026).)*
+*(For deeper procurement breakdowns, see [14 Best GEO Tools for AI Overviews & LLM Tracking (2026)](https://www.innflows.com/blog/seo/best-geo-optimization-tools-ai-seo-2026), [GEO Audit Tools for Technical SEO: 8 Platforms Compared](https://www.innflows.com/blog/seo/best-technical-geo-ai-readiness-audit-tools-2026), [7 GEO Platforms Compared](https://www.innflows.com/blog/seo/how-to-choose-geo-tools-for-ai-search-visibility-monitoring), and [Profound Pricing & 5 Self-Serve Alternatives](https://www.innflows.com/blog/seo/profound-pricing-and-alternatives-2026).)*
 
 ---
 
@@ -242,6 +242,20 @@ Contributions of peer-reviewed papers, reproducible benchmarks, open-source tool
 If you reference the open benchmark datasets or framework in academic papers, blog posts, or industry reports, you can cite this repository via GitHub's **"Cite this repository"** button ([`CITATION.cff`](./CITATION.cff)) or attribute:
 
 > **Innflows Research (2026).** *Awesome GEO & AEO: Generative and Answer Engine Optimization Research, AI Crawler Specifications & Open Benchmarks.* `https://github.com/innflows/awesome-geo-aeo` · `https://www.innflows.com`
+
+### Listed Projects & Benchmarks (Optional Badge)
+
+Projects, datasets, and studies included in this index are welcome to display the official listing badge or reference link:
+
+![Listed on Awesome GEO & AEO](./assets/listed-badge.svg)
+
+```markdown
+[![Listed on Awesome GEO & AEO](https://raw.githubusercontent.com/innflows/awesome-geo-aeo/main/assets/listed-badge.svg)](https://github.com/innflows/awesome-geo-aeo)
+```
+
+```html
+Listed in <a href="https://github.com/innflows/awesome-geo-aeo">Awesome GEO &amp; AEO</a> (maintained by <a href="https://www.innflows.com">Innflows Research</a>)
+```
 
 ## License
 

@@ -146,6 +146,7 @@
 - **[Conductor 2026 AEO / GEO 行业基准报告](https://www.conductor.com/academy/aeo-geo-benchmarks-report/)** *(Conductor, 2026)* — 覆盖 `13,770` 个企业域名的 AI 引流占比与引用份额分析。
 - **[Vercel 团队如何面向 LLM 与 AI 搜索改造技术 SEO](https://vercel.com/blog/how-were-adapting-seo-for-llms-and-ai-search)** *(Vercel Engineering)* — 一线工程团队关于 SSR 载荷精简、文档结构化与 AI 爬虫遥测的实战复盘。
 - **[Staila 会计软件 AI 推荐实证研究（50 题 / 150 份回答）](https://staila.app/reports/accounting-software)** *(Staila, 2026-12)* — 基于 ChatGPT、Gemini 与 Claude 官方 API 评测 50 个中小企业采购问题：前五品牌占 `70%` 提及量，QuickBooks 在 `141` 份回答中 `88` 次居首；逐条回答 CSV 数据以 CC BY 4.0 开源发布于 [Hugging Face](https://huggingface.co/datasets/staila/ai-recommendations-accounting-software)。
+- **[提问语言决定推荐市场（西班牙语、加泰罗尼亚语、巴斯克语、加利西亚语 / 2,160 份回答）](https://doi.org/10.5281/zenodo.24643046)** *(Exista.io, Zenodo 工作论文, 2026-11)* — 用四种语言向六个 AI 助手提出相同的 `30` 个购买问题：加泰罗尼亚语、巴斯克语、加利西亚语回答与西班牙语回答的企业重合率分别为 `37%`、`30%`、`39%`，而两次西班牙语回答之间为 `56%`；论文、数据与代码以 CC BY 4.0 发布。
 
 ---
 

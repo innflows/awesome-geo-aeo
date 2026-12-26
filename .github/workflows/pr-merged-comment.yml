@@ -1,66 +1,85 @@
 name: Post-Merge Contributor Badge Note
 
 on:
-  pull_request_target:
-    types: [closed]
+  push:
+    branches: [main]
 
 permissions:
-  pull-requests: write
+  contents: read
+  pull-requests: read
+  issues: write
 
 jobs:
   merged-note:
     name: Share Listed Badge & Reference Snippet
-    if: >-
-      github.event.pull_request.merged == true &&
-      github.event.pull_request.user.type != 'Bot' &&
-      !contains(fromJSON('["daniel-innflows", "dgy5554"]'), github.event.pull_request.user.login)
     runs-on: ubuntu-latest
     steps:
-      - name: Post badge and attribution snippet if not already shared
+      - name: Post badge and attribution snippet for newly merged external PRs
         uses: actions/github-script@v7
         with:
           script: |
-            const pr = context.payload.pull_request;
             const owner = context.repo.owner;
             const repo = context.repo.repo;
-            const issue_number = pr.number;
-            const author = pr.user.login;
+            const commit_sha = context.sha;
+            const maintainers = new Set(['daniel-innflows', 'dgy5554']);
 
-            const existing = await github.paginate(github.rest.issues.listComments, {
+            const { data: prs } = await github.rest.repos.listPullRequestsAssociatedWithCommit({
               owner,
               repo,
-              issue_number,
-              per_page: 100,
+              commit_sha,
             });
 
-            const alreadyPosted = existing.some(
-              (c) => typeof c.body === 'string' && c.body.includes('assets/listed-badge.svg')
-            );
-            if (alreadyPosted) {
-              core.info(`PR #${issue_number} already has a listed-badge comment; skipping.`);
+            if (!prs || prs.length === 0) {
+              core.info(`No merged PRs associated with commit ${commit_sha}; skipping.`);
               return;
             }
 
-            const body = [
-              `Thanks again @${author} — your contribution is now live on \`main\`!`,
-              '',
-              'If you would like to note the listing in your repository, dataset card, or research/documentation page (completely optional), feel free to use either snippet below:',
-              '',
-              '**Markdown badge** *(for GitHub, Hugging Face, or Zenodo READMEs)*:',
-              '![Listed on Awesome GEO & AEO](https://raw.githubusercontent.com/innflows/awesome-geo-aeo/main/assets/listed-badge.svg)',
-              '```markdown',
-              '[![Listed on Awesome GEO & AEO](https://raw.githubusercontent.com/innflows/awesome-geo-aeo/main/assets/listed-badge.svg)](https://github.com/innflows/awesome-geo-aeo)',
-              '```',
-              '',
-              '**HTML reference** *(for web reports, docs, or page footers)*:',
-              '```html',
-              'Listed in <a href="https://github.com/innflows/awesome-geo-aeo">Awesome GEO &amp; AEO</a> (maintained by <a href="https://www.innflows.com">Innflows Research</a>)',
-              '```',
-            ].join('\n');
+            for (const pr of prs) {
+              if (!pr.merged_at) continue;
+              if (!pr.user || pr.user.type === 'Bot' || maintainers.has(pr.user.login)) {
+                core.info(`PR #${pr.number} is from maintainer/bot (${pr.user?.login}); skipping.`);
+                continue;
+              }
 
-            await github.rest.issues.createComment({
-              owner,
-              repo,
-              issue_number,
-              body,
-            });
+              const issue_number = pr.number;
+              const author = pr.user.login;
+              const existing = await github.paginate(github.rest.issues.listComments, {
+                owner,
+                repo,
+                issue_number,
+                per_page: 100,
+              });
+
+              const alreadyPosted = existing.some(
+                (c) => typeof c.body === 'string' && c.body.includes('assets/listed-badge.svg')
+              );
+              if (alreadyPosted) {
+                core.info(`PR #${issue_number} already has a listed-badge comment; skipping.`);
+                continue;
+              }
+
+              const body = [
+                `Thanks again @${author} — your contribution is now live on \`main\`!`,
+                '',
+                'If you would like to note the listing in your repository, dataset card, or research/documentation page (completely optional), feel free to use either snippet below:',
+                '',
+                '**Markdown badge** *(for GitHub, Hugging Face, or Zenodo READMEs)*:',
+                '![Listed on Awesome GEO & AEO](https://raw.githubusercontent.com/innflows/awesome-geo-aeo/main/assets/listed-badge.svg)',
+                '```markdown',
+                '[![Listed on Awesome GEO & AEO](https://raw.githubusercontent.com/innflows/awesome-geo-aeo/main/assets/listed-badge.svg)](https://github.com/innflows/awesome-geo-aeo)',
+                '```',
+                '',
+                '**HTML reference** *(for web reports, docs, or page footers)*:',
+                '```html',
+                'Listed in <a href="https://github.com/innflows/awesome-geo-aeo">Awesome GEO &amp; AEO</a> (maintained by <a href="https://www.innflows.com">Innflows Research</a>)',
+                '```',
+              ].join('\n');
+
+              await github.rest.issues.createComment({
+                owner,
+                repo,
+                issue_number,
+                body,
+              });
+              core.info(`Posted listed-badge comment on PR #${issue_number}.`);
+            }

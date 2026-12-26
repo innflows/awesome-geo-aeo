@@ -178,6 +178,7 @@
 | **[AthenaHQ](https://www.athenahq.ai)** | 主流 LLM 与答案引擎界面 | 支持 — 信源归因与竞品声量占比（SoV） | 提供 GEO 优化建议与内容工作流 | 自助 Growth 档与企业档 |
 | **[Conductor](https://www.conductor.com)** | 企业级 AEO / AI 搜索 + 传统自然搜索 SEO | 支持 — 企业级引用与 AI 引流洞察 | **支持** — 企业级技术 SEO + 内容智能平台 | 企业定制年框 |
 | **[Lanesra AI](https://lanesra.ai)** | ChatGPT、Gemini、Google AI、Perplexity（可扩展附加模型） | 支持 — 信源与引用追踪 | 按主题提供下一步优化建议 | 自助版 **€60/月起**（不含增值税，60 词/3 模型，含 3 天试用） |
+| **[Geordy](https://geordy.ai)** | Google AI Mode、ChatGPT、Perplexity（免费版仅含 AI Mode） | 支持：显示哪些答案链接到网站及其引用信源 | 托管每个页面的干净副本（Markdown、JSON-LD、llms.txt），并统计抓取这些副本的 AI 爬虫 | 免费版（1 个网站、5 个页面） · 自助版 **$49/月**（年付 $39/月） · **$149/月** · **$399/月** |
 
 *(延伸选型对比详见：[2026 年 14 款主流 GEO 与 AI 搜索可见度工具横评](https://www.innflows.com/blog/seo/best-geo-optimization-tools-ai-seo-2026)、[8 款技术 SEO 与官网 AI 就绪度审计工具对比](https://www.innflows.com/blog/seo/best-technical-geo-ai-readiness-audit-tools-2026) 与 [Profound 定价拆解及 5 款自助替代方案](https://www.innflows.com/blog/seo/profound-pricing-and-alternatives-2026)。)*
 

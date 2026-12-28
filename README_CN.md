@@ -100,7 +100,7 @@
 
 ## 4. 顶会与同行评审学术论文精选 (2023–2026)
 
-> 📚 **完整 72 篇论文逐篇深度拆解、CSV/BibTeX 文献库与《2023–2026 体系化综述》**：请访问姊妹专仓 **[`innflows/geo-aeo-papers`](https://github.com/innflows/geo-aeo-papers)**（[中文体系化综述 `SURVEY_CN.md`](https://github.com/innflows/geo-aeo-papers/blob/main/SURVEY_CN.md) · [72 篇逐篇中文解析 `README_CN.md`](https://github.com/innflows/geo-aeo-papers/blob/main/README_CN.md)）
+> 📚 **完整 78 篇论文逐篇深度拆解、CSV/BibTeX 文献库与《2023–2026 体系化综述》**：请访问姊妹专仓 **[`innflows/geo-aeo-papers`](https://github.com/innflows/geo-aeo-papers)**（[中文体系化综述 `SURVEY_CN.md`](https://github.com/innflows/geo-aeo-papers/blob/main/SURVEY_CN.md) · [78 篇逐篇中文解析 `README_CN.md`](https://github.com/innflows/geo-aeo-papers/blob/main/README_CN.md)）
 
 ### 基础范式、检索引用机制与测量理论
 
@@ -117,11 +117,14 @@
 - **[Understanding ChatGPT Citations: Evidence from Production Web Search Across Model Generations](https://arxiv.org/abs/2610.15382)** *(arXiv 2026 v2 · `GPT-5.2` 至 `GPT-5.5`)* — 追踪生产级 ChatGPT Web 检索到引用全链路：*Thinking* 模式多轮检索而 *Instant* 单轮检索，视频与论坛站在候选池中更少被最终引用；合并 Google Search 与 Responses API 外部代理仅能召回约 `25%` 的精确被引 URL，但在域名与品牌实体粒度吻合度显著更高（候选池内预测 `AUC > 0.74`）。
 - **[What Drives AI Citations? Content, Retrieval and Model Knowledge in GEO](https://arxiv.org/abs/2610.15033)** *(arXiv 2026 · 多伦多大学，`158,099` 回答 / `468,037` 引用)* — 控制同站固定效应后，检索回放变量解释同域名页面引用差异的约 `32%`，而表面排版特征仅占约 `2.8%`，证实问题对齐的标题与检索覆盖度优先于单纯套用 FAQ/Schema 外壳。
 - **[What does `utm_source=chatgpt.com` on a visit prove?](https://arxiv.org/abs/2612.28568)** *(arXiv 2026 · 受控归因实测)* — 证实 ChatGPT Web 在回答点击中 `20/20` 附加 `utm_source=chatgpt.com`（无 `Referer`），但对用户粘贴回显的未抓取页乃至 `HTTP 404` 链接同样 `5/5` 自动附加该参数；同期 Claude Web `0/35` 发送 UTM 或 `Referer`（落入 Direct 暗流量），Perplexity 与 Gemini 仅发 `Referer` 不加 UTM。
+- **[Temporal Dynamics of Topical Relevance](https://arxiv.org/abs/2612.18447)** *(ECIR 2027 Full Paper · 科隆应用技术大学 / GESIS)* — 纵向对比 `20` 个动态与 `10` 个稳定话题：动态话题 SERP 一天后平均替换 `47.5%` 结果，且仅 `27%` 触发 Google **AI Overviews**（稳定话题高达 `73%`），同时 `3` 个大模型的合成评分均未能复现 `60%` 的人工时效相关性标签漂移。
 
 ### 知识冲突、证据问责与对抗鲁棒性
 
 - **[ConflictBank](https://arxiv.org/abs/2408.12076)** *(NeurIPS 2024 · `740 万` 声明-证据对)* — 研究大模型在“预训练内部记忆”与“外部检索网页证据”冲突时的仲裁机制。
 - **[TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG](https://arxiv.org/abs/2612.25259)** *(arXiv 2026)* — 揭示离线随机样本校准的引用核验器在面对检索筛选后的高相似候选片段时会出现“选择后假阳性膨胀”，提出带显式弃权（Abstain）的查询级 Bonferroni FWER 支撑证书机制。
+- **[A Legion of Unruly Robots! 商业聊天机器人 `robots.txt` 合规 120 天蜜罐审计](https://arxiv.org/abs/2612.05667)** *(arXiv 2026 · `51,302` 次探测)* — 覆盖 6 大商业聊天机器人 API 的受控蜜罐审计：首发即设 `robots.txt` 限制可使 4/6 家平台显著收敛（1 家仍无视），但**已索引后再撤回授权几乎无效**，根因在于读取 `robots.txt` 的爬虫与对话实时取数代理属于两套独立管线。
+- **[When Retrieval Becomes Authority: RAG 检索诱导「认识论漂移」](https://arxiv.org/abs/2612.34833)** *(arXiv 2026 · Gemini / Perplexity / ChatGPT 受控审计)* — 污染检索在不触发安全/毒性信号的前提下使事实率从 `0.841` 跌至 `0.551`，并将 `46/90` 回答推向高风险虚假背书；引入 `Shielded RAG` 指令可将高风险背书降至 `0/90` 并恢复事实率至 `0.767`。
 - **[GEO-Bench: Benchmarking Ranking Manipulation in Generative Engine Optimization](https://arxiv.org/abs/2605.29107)** *(arXiv 2026)* — 从有效性与隐蔽性双维度对比白帽结构化优化与对抗性操纵。
 - **[GASLITE](https://arxiv.org/abs/2412.20953)** & **[Strategic Text Sequences](https://arxiv.org/abs/2406.18382)** *(arXiv 2024)* — 揭示稠密检索投毒与隐藏提示词注入风险，印证可持续的品牌 GEO 必须建立在透明白帽结构与权威域名共现之上。
 
@@ -133,6 +136,7 @@
 
 - **[Google Search Central — 在 AI 搜索体验中取得成功](https://developers.google.com/search/blog/2025/05/succeeding-in-ai-search)** — Google 官方针对 AI Overviews 与 AI Mode 的抓取、结构化数据一致性与原创内容指南。
 - **[OpenAI — 官方爬虫体系说明 (`OAI-SearchBot`, `ChatGPT-User`, `GPTBot`)](https://platform.openai.com/docs/bots)** — ChatGPT 搜索引用放行规则与官方可验证 IP 段列表。
+- **[OpenAI — ChatGPT Search 网页推荐、排序与个性化官方说明](https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization)** *(OpenAI Help Center, 2026-12)* — OpenAI 首次官方完整文档化 ChatGPT Search 排序三要素（**相关性 Relevance、时效性 Recency、意图 Intent**）、Query Fan-Out 与第三方搜索源协同机制，以及 Memory / 自定义指令 / 连接应用的个性化影响（官方建议使用 Temporary Chats 获取无偏基准）。
 - **[Cloudflare — AI Bots 识别与边缘防护文档](https://developers.cloudflare.com/bots/concepts/bot/#ai-bots)** — 在 CDN/WAF 层区分“已验证 AI 搜索爬虫”与“未授权训练抓取器”、避免误拦实时搜索引用的官方配置说明。
 - **[`llms.txt` 官方协议提案 (`llmstxt.org`)](https://llmstxt.org/)** — 面向大语言模型在 `/llms.txt` 与 `/llms-full.txt` 提供轻量级 Markdown 站点索引的社区标准。
 - **[RFC 9309 — Robots 排除协议国际标准](https://www.rfc-editor.org/rfc/rfc9309.html)** — 包含最长路径匹配优先级、通配符与 `$` 结尾锚点规范。
@@ -149,6 +153,7 @@
 - **[The Absence Index 软件品类推荐基准（140 题 / 2,095 份回答）](https://doi.org/10.5281/zenodo.22907695)** *(Broadcastwell, 2026-09)* — 横跨 `14` 个软件品类向 ChatGPT、Claude、Perplexity、Google AI Overviews 与 Google AI Mode 各运行 `3` 轮提问，统计 `286` 家软件商提及频次与 `95%` 置信区间；完整回答、引用链接与分行业 CSV 以 CC BY 4.0 开源归档于 Zenodo。
 - **[提问语言决定推荐市场（西班牙语、加泰罗尼亚语、巴斯克语、加利西亚语 / 2,160 份回答）](https://doi.org/10.5281/zenodo.24643046)** *(Exista.io, Zenodo 工作论文, 2026-11)* — 用四种语言向六个 AI 助手提出相同的 `30` 个购买问题：加泰罗尼亚语、巴斯克语、加利西亚语回答与西班牙语回答的企业重合率分别为 `37%`、`30%`、`39%`，而两次西班牙语回答之间为 `56%`；论文、数据与代码以 CC BY 4.0 归档于 Zenodo。
 - **[100 个商业品牌、15 家 GEO 厂商与 25 个印度站点 HTTP 实证审计（2026-12）](https://github.com/verpeak/ai-crawlers-benchmark-2026)** *(Verpeak, 2026-12)* — 对 `robots.txt` AI 爬虫规则、`/llms.txt`、`/pricing.md` 与首页 `Offer`/`Product` JSON-LD 进行 HTTP 检测：`77/100` 商业站点返回 `/llms.txt`，`21/100` 返回 `/pricing.md`（D2C 为 `0/45`），`12/100` 提供 `Offer`/`Product` JSON-LD，`5/100` 返回 `403`/`429`，`10/15` GEO 厂商返回 `/llms.txt`（`/pricing.md` 为 `3/15`），`0/25` 印度 D2C 与代理商站点返回 `/pricing.md`；CSV 数据以 CC BY 4.0 开源，附 MIT `audit.py`。
+- **[只看 AI 可见度漏掉核心维度：4 大引擎 46,621 条情感与保留限定实证](https://www.searchenginejournal.com/ai-visibility-without-sentiment-is-missing-the-critical-metric/600083/)** *(Search Engine Journal, 2026-12)* — 横跨 4 个 AI 引擎、5 个英国电商品类与 50 组品牌市场（`46,621` 条数据点）证实：相近提及率下品牌遭遇“保留意见/负面限定（Caveat Exposure）”的比例可差近 `5 倍`（`31.09%` vs `31.61%` 可见度对应 `4.17%` vs `19.67%` 保留限定率，跨品类均值 `12.20%`）。
 
 ---
 

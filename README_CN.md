@@ -168,6 +168,7 @@
 - **[`amplifying-ai/ai-product-bench`](https://github.com/amplifying-ai/ai-product-bench)** *(开源)* — 评测不同语言模型商品推荐召回率的测试框架。
 - **[Google 富媒体搜索结果测试](https://search.google.com/test/rich-results)** & **[Schema Markup Validator](https://validator.schema.org/)** — 官方免费 JSON-LD 语法与富结果资格校验工具。
 - **[`CancelYourSaas/seo-mcp`](https://github.com/CancelYourSaas/seo-mcp)** *(MIT 开源 · Node.js stdio MCP Server · npm `@cancelyoursaas/seo-mcp`)* — 自带 API Key 本地运行的免费 SEO 与 AI 可见度 MCP Server，集成 GSC/GA4/Bing Webmaster 报告、技术站内爬虫、AI 就绪度评分（`llms.txt`、爬虫权限、结构化数据）及 ChatGPT / Claude / Perplexity 可见度检查。
+- **[`yfdcbigb/aeo-fixer-cli`](https://github.com/yfdcbigb/aeo-fixer-cli)** *(MIT 开源 · Node.js & Python)* — 零依赖命令行工具，通过托管扫描 API 对公开网址执行 14 项 AI 就绪度检查（10 款 AI 爬虫的 `robots.txt` 规则、`/llms.txt`、JSON-LD、站点地图、服务端渲染正文）并评分，支持 `--json` 输出与 `--exit-code` CI 门禁。
 
 ### 6.2 多引擎商业化 GEO / AEO 平台客观对比（2026 年 12 月公开核验）
 

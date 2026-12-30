@@ -188,6 +188,7 @@ This repository hosts machine-readable CSV datasets from empirical audits so res
 - **[`amplifying-ai/ai-product-bench`](https://github.com/amplifying-ai/ai-product-bench)** *(Open Source)* — Evaluation harness for testing product recommendation recall across language models.
 - **[Google Rich Results Test](https://search.google.com/test/rich-results)** & **[Schema Markup Validator](https://validator.schema.org/)** — Free official validators for verifying JSON-LD syntax and Google rich-result eligibility.
 - **[`CancelYourSaas/seo-mcp`](https://github.com/CancelYourSaas/seo-mcp)** *(MIT · Node.js stdio MCP server · npm `@cancelyoursaas/seo-mcp`)* — Local BYOK MCP server combining GSC/GA4/Bing Webmaster reports, a robots-aware technical site crawler, AI-readiness scoring (`llms.txt`, crawler access, schema), and live visibility checks across ChatGPT, Claude, and Perplexity.
+- **[GEO Recommendation Audit](https://github.com/litich001/geo-recommendation-audit)** *(MIT · Python)* — Scores manually annotated search answers by engine, separating mentions, recommendations, explicit first choices and source links. Reports coverage and leaves rates undefined when no answers are valid.
 
 ### 6.2 Multi-Engine GEO & AEO Platforms (2026 Comparison Matrix)
 

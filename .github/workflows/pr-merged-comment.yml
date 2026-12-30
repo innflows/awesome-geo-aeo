@@ -1,40 +1,66 @@
 name: Post-Merge Contributor Badge Note
 
 on:
+  pull_request_target:
+    types: [closed]
   push:
     branches: [main]
+  workflow_dispatch:
+    inputs:
+      pr_number:
+        description: "Optional merged PR number to backfill or verify write access"
+        required: false
+        type: string
 
 permissions:
   contents: read
-  pull-requests: read
+  pull-requests: write
   issues: write
+
+concurrency:
+  group: pr-merged-comment
+  cancel-in-progress: false
 
 jobs:
   merged-note:
     name: Share Listed Badge & Reference Snippet
+    if: >-
+      github.event_name != 'pull_request_target' ||
+      github.event.pull_request.merged == true
     runs-on: ubuntu-latest
     steps:
       - name: Post badge and attribution snippet for newly merged external PRs
-        uses: actions/github-script@v7
+        uses: actions/github-script@v9
         with:
           script: |
             const owner = context.repo.owner;
             const repo = context.repo.repo;
-            const commit_sha = context.sha;
             const maintainers = new Set(['daniel-innflows', 'dgy5554']);
 
-            const { data: prs } = await github.rest.repos.listPullRequestsAssociatedWithCommit({
-              owner,
-              repo,
-              commit_sha,
-            });
+            let targetPrs = [];
+            if (context.eventName === 'pull_request_target') {
+              if (context.payload.pull_request?.merged) {
+                targetPrs = [context.payload.pull_request];
+              }
+            } else if (context.eventName === 'workflow_dispatch' && context.payload.inputs?.pr_number) {
+              const pull_number = Number(context.payload.inputs.pr_number);
+              const { data: pr } = await github.rest.pulls.get({ owner, repo, pull_number });
+              targetPrs = [pr];
+            } else {
+              const { data: prs } = await github.rest.repos.listPullRequestsAssociatedWithCommit({
+                owner,
+                repo,
+                commit_sha: context.sha,
+              });
+              targetPrs = prs || [];
+            }
 
-            if (!prs || prs.length === 0) {
-              core.info(`No merged PRs associated with commit ${commit_sha}; skipping.`);
+            if (targetPrs.length === 0) {
+              core.info('No merged PRs matched this event; skipping.');
               return;
             }
 
-            for (const pr of prs) {
+            for (const pr of targetPrs) {
               if (!pr.merged_at) continue;
               if (!pr.user || pr.user.type === 'Bot' || maintainers.has(pr.user.login)) {
                 core.info(`PR #${pr.number} is from maintainer/bot (${pr.user?.login}); skipping.`);
@@ -54,14 +80,19 @@ jobs:
                 (c) => typeof c.body === 'string' && c.body.includes('assets/listed-badge.svg')
               );
               if (alreadyPosted) {
-                core.info(`PR #${issue_number} already has a listed-badge comment; skipping.`);
+                if (context.eventName === 'workflow_dispatch') {
+                  await github.rest.pulls.update({ owner, repo, pull_number: issue_number });
+                  core.info(`Verified pull-requests:write permission on PR #${issue_number}; badge comment already present.`);
+                } else {
+                  core.info(`PR #${issue_number} already has a listed-badge comment; skipping.`);
+                }
                 continue;
               }
 
               const body = [
                 `Thanks again @${author} — your contribution is now live on \`main\`!`,
                 '',
-                'If you would like to note the listing in your repository, dataset card, or research/documentation page (completely optional), feel free to use either snippet below:',
+                'If this directory is helpful to your work, a ⭐ star on the repository is always appreciated. And if you would like to note the listing in your repository, dataset card, or research/documentation page (completely optional), feel free to use either snippet below:',
                 '',
                 '**Markdown badge** *(for GitHub, Hugging Face, or Zenodo READMEs)*:',
                 '![Listed on Awesome GEO & AEO](https://raw.githubusercontent.com/innflows/awesome-geo-aeo/main/assets/listed-badge.svg)',

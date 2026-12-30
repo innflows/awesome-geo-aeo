@@ -81,7 +81,7 @@ jobs:
               );
               if (alreadyPosted) {
                 if (context.eventName === 'workflow_dispatch') {
-                  await github.rest.pulls.update({ owner, repo, pull_number: issue_number });
+                  await github.rest.pulls.update({ owner, repo, pull_number: issue_number, title: pr.title });
                   core.info(`Verified pull-requests:write permission on PR #${issue_number}; badge comment already present.`);
                 } else {
                   core.info(`PR #${issue_number} already has a listed-badge comment; skipping.`);

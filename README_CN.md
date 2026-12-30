@@ -154,6 +154,7 @@
 - **[提问语言决定推荐市场（西班牙语、加泰罗尼亚语、巴斯克语、加利西亚语 / 2,160 份回答）](https://doi.org/10.5281/zenodo.24643046)** *(Exista.io, Zenodo 工作论文, 2026-11)* — 用四种语言向六个 AI 助手提出相同的 `30` 个购买问题：加泰罗尼亚语、巴斯克语、加利西亚语回答与西班牙语回答的企业重合率分别为 `37%`、`30%`、`39%`，而两次西班牙语回答之间为 `56%`；论文、数据与代码以 CC BY 4.0 归档于 Zenodo。
 - **[100 个商业品牌、15 家 GEO 厂商与 25 个印度站点 HTTP 实证审计（2026-12）](https://github.com/verpeak/ai-crawlers-benchmark-2026)** *(Verpeak, 2026-12)* — 对 `robots.txt` AI 爬虫规则、`/llms.txt`、`/pricing.md` 与首页 `Offer`/`Product` JSON-LD 进行 HTTP 检测：`77/100` 商业站点返回 `/llms.txt`，`21/100` 返回 `/pricing.md`（D2C 为 `0/45`），`12/100` 提供 `Offer`/`Product` JSON-LD，`5/100` 返回 `403`/`429`，`10/15` GEO 厂商返回 `/llms.txt`（`/pricing.md` 为 `3/15`），`0/25` 印度 D2C 与代理商站点返回 `/pricing.md`；CSV 数据以 CC BY 4.0 开源，附 MIT `audit.py`。
 - **[只看 AI 可见度漏掉核心维度：4 大引擎 46,621 条情感与保留限定实证](https://www.searchenginejournal.com/ai-visibility-without-sentiment-is-missing-the-critical-metric/600083/)** *(Search Engine Journal, 2026-12)* — 横跨 4 个 AI 引擎、5 个英国电商品类与 50 组品牌市场（`46,621` 条数据点）证实：相近提及率下品牌遭遇“保留意见/负面限定（Caveat Exposure）”的比例可差近 `5 倍`（`31.09%` vs `31.61%` 可见度对应 `4.17%` vs `19.67%` 保留限定率，跨品类均值 `12.20%`）。
+- **[ChatGPT 会点名哪些实体门店？（2,335 条 Google 地图商家 / 400 份回答）](https://tokino.ai/study/storefront)** *(Tokino, 2026-12)* — 覆盖美国 `10` 个城市的咖啡馆、美发店、礼品店与牙科诊所，每条商家信息对照其所在品类与城市的 `10` 份 ChatGPT 回答：`245` 家（`10.5%`）至少被点名一次；显示网站的商家为 `12.3%`，未显示网站的为 `1.4%`（事后分组，不代表因果关系）；按城市与品类汇总的 CSV 数据以 CC BY 4.0 归档于 [Zenodo](https://doi.org/10.5281/zenodo.25560551)。
 
 ---
 

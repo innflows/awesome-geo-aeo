@@ -1,8 +1,6 @@
 name: Post-Merge Contributor Badge Note
 
 on:
-  pull_request_target:
-    types: [closed]
   push:
     branches: [main]
   workflow_dispatch:
@@ -24,9 +22,6 @@ concurrency:
 jobs:
   merged-note:
     name: Share Listed Badge & Reference Snippet
-    if: >-
-      github.event_name != 'pull_request_target' ||
-      github.event.pull_request.merged == true
     runs-on: ubuntu-latest
     steps:
       - name: Post badge and attribution snippet for newly merged external PRs
@@ -38,11 +33,7 @@ jobs:
             const maintainers = new Set(['daniel-innflows', 'dgy5554']);
 
             let targetPrs = [];
-            if (context.eventName === 'pull_request_target') {
-              if (context.payload.pull_request?.merged) {
-                targetPrs = [context.payload.pull_request];
-              }
-            } else if (context.eventName === 'workflow_dispatch' && context.payload.inputs?.pr_number) {
+            if (context.eventName === 'workflow_dispatch' && context.payload.inputs?.pr_number) {
               const pull_number = Number(context.payload.inputs.pr_number);
               const { data: pr } = await github.rest.pulls.get({ owner, repo, pull_number });
               targetPrs = [pr];

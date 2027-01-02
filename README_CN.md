@@ -187,6 +187,7 @@
 | **[Lanesra AI](https://lanesra.ai)** | ChatGPT、Gemini、Google AI、Perplexity（可扩展附加模型） | 支持 — 信源与引用追踪 | 按主题提供下一步优化建议 | 自助版 **€60/月起**（不含增值税，60 词/3 模型，含 3 天试用） |
 | **[Geordy](https://geordy.ai)** | Google AI Mode、ChatGPT、Perplexity（免费版仅含 AI Mode） | 支持：显示哪些答案链接到网站及其引用信源 | 托管每个页面的干净副本（Markdown、JSON-LD、llms.txt），并统计抓取这些副本的 AI 爬虫 | 免费版（1 个网站、5 个页面） · 自助版 **$49/月**（年付 $39/月） · **$149/月** · **$399/月** |
 | **[Verpeak](https://verpeak.com)** | 10 个 AI 引擎（ChatGPT、Perplexity、Google AI Overviews、Google AI Mode、Gemini、Copilot、Meta AI、DeepSeek，及 Claude 与 Grok 每周深度检查），覆盖 44 个地区 | 支持：品牌提及、引用归因、AI 购物卡片与事实/定价声明核查 | **支持** — 42 个 AI 爬虫抓取审计、`/llms.txt`、`/pricing.md`、Product/Offer JSON-LD、CMS 同步、远程 MCP（`/api/mcp`）与人工审核 GitHub PR | 免费审计与 9 款免登录工具 · 自助版 **$99/月** Starter · **$249/月** Growth · **$549/月** Agency（付费版不限席位） |
+| **[AskCrawl](https://www.askcrawl.com/zh/)** | 43 个入口分开采集：ChatGPT、Gemini、Google AI Overviews、AI Mode、Perplexity、Claude、Copilot、Grok、Meta AI，以及豆包、DeepSeek、千问、元宝、Kimi、文心的网页与手机 App | 支持：逐条标明来源是用进回答、只是搜到，还是平台未说明；原始返回附 SHA-256，保留 12 个月 | 只做采集与测量：REST API、远程 MCP（`/mcp`）、命令行、定时监测、带 95% 区间的可见度报告 | 无月费 · 按条计费 **$0.0013–$0.2113**（ChatGPT 网页 $0.0018，豆包 App $0.0191）· 最低充值 $10 · 送 $0.20 试用额度 |
 
 *(延伸选型对比详见：[2026 年 14 款主流 GEO 与 AI 搜索可见度工具横评](https://www.innflows.com/blog/seo/best-geo-optimization-tools-ai-seo-2026)、[8 款技术 SEO 与官网 AI 就绪度审计工具对比](https://www.innflows.com/blog/seo/best-technical-geo-ai-readiness-audit-tools-2026) 与 [Profound 定价拆解及 5 款自助替代方案](https://www.innflows.com/blog/seo/profound-pricing-and-alternatives-2026)。)*
 
